@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Can Suyu uygulama ikonu: su damlasının içinde filiz -->
+  <rect width="1024" height="1024" fill="#234823"/>
+  <circle cx="512" cy="560" r="330" fill="#2C5A2C"/>
+  <!-- su damlası -->
+  <path d="M512 150 C 512 150, 760 430, 760 590 A 248 248 0 0 1 264 590 C 264 430, 512 150, 512 150 Z" fill="#C5DFAA"/>
+  <!-- damla parlaklığı -->
+  <path d="M352 600 A 165 165 0 0 0 430 740" fill="none" stroke="#E7EDDE" stroke-width="26" stroke-linecap="round" opacity="0.9"/>
+  <!-- filiz gövdesi -->
+  <path d="M512 770 C 512 700, 512 640, 518 560" fill="none" stroke="#234823" stroke-width="30" stroke-linecap="round"/>
+  <!-- sol yaprak -->
+  <path d="M514 612 C 470 612, 400 590, 384 512 C 450 500, 510 530, 514 612 Z" fill="#234823"/>
+  <!-- sağ yaprak -->
+  <path d="M520 560 C 528 480, 590 432, 668 440 C 660 520, 600 566, 520 560 Z" fill="#234823"/>
+  <!-- küçük mavi damla (sulama) -->
+  <path d="M748 214 C 748 214, 796 272, 796 302 A 48 48 0 0 1 700 302 C 700 272, 748 214, 748 214 Z" fill="#1B64C8"/>
+</svg>
